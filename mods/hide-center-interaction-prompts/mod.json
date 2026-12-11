@@ -3,5 +3,7 @@
   "name": "Hide Center Interaction Prompts",
   "version": "6.0.1",
   "author": "Sirrus233",
+  "icon": "res/icon.png",
+  "banner": "res/banner.png",
   "description": "Hides the intrusive bottom-center A prompt for standard actions."
 }
