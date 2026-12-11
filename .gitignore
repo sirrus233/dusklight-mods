@@ -3,3 +3,4 @@
 /.vs/
 __pycache__/
 /CMakeUserPresets.json
+dist/
