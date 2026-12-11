@@ -1,0 +1,15 @@
+cmake_minimum_required(VERSION 3.26)
+project(DusklightMods LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(DUSK_DIR "" CACHE PATH "Path to a Dusklight v2.0.3 source checkout")
+if(NOT EXISTS "${DUSK_DIR}/sdk/CMakeLists.txt")
+    message(FATAL_ERROR "Set DUSK_DIR to the Dusklight v2.0.3 source checkout.")
+endif()
+add_subdirectory("${DUSK_DIR}/sdk" dusk-sdk EXCLUDE_FROM_ALL)
+
+set(MOD_LICENSE_DIR "${CMAKE_CURRENT_BINARY_DIR}/mod-res")
+configure_file(LICENSE "${MOD_LICENSE_DIR}/LICENSE" COPYONLY)
+add_subdirectory(mods/hide-center-interaction-prompts)
+add_subdirectory(mods/water-refraction-bleed-fix)

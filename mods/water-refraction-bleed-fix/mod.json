@@ -1,0 +1,7 @@
+{
+  "id": "local.dusklight.water_edges",
+  "name": "Water Refraction Bleed Fix",
+  "version": "0.2.1",
+  "author": "Sirrus233",
+  "description": "Experimental water refraction correction. Fixes blurred edges when Link, NPCs, or objects are positioned in front of a body of water."
+}
