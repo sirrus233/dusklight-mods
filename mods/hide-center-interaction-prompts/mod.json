@@ -1,7 +1,7 @@
 {
   "id": "local.dusklight.hide_jump_prompt",
   "name": "Hide Center Interaction Prompts",
-  "version": "1.0",
+  "version": "1.0.0",
   "author": "Sirrus233",
   "icon": "res/icon.png",
   "banner": "res/banner.png",
